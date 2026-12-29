@@ -1,3 +1,3 @@
-## Pruebas
-La integración continua se hace en las máquinas virtuales de mi NAS con `probar` (`probar --help`), no en GitHub Actions: no lances, actives ni crees flujos para probar o compilar salvo que te lo pida. Publicar y firmar se quedan en GitHub.
-Si no tienes la orden `probar` o no llega al NAS (por ejemplo, en una sesión en la nube), prueba lo que puedas ahí mismo y dime qué queda por probar en el NAS.
+## Tests
+Continuous integration runs on the virtual machines of my NAS with `probar` (`probar --help`), not on GitHub Actions: don't run, enable or create workflows to test or build unless I ask. Publishing and signing stay on GitHub.
+If you don't have the `probar` command or it can't reach the NAS (for example, in a cloud session), test what you can right there and tell me what is left to test on the NAS.
